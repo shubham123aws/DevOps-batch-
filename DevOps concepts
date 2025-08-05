@@ -1,0 +1,86 @@
+What is DevOps
+
+> "Imagine you want to build an app like Zomato or Swiggy.
+> Developers write the code, testers test the app, and operations team deploys it.
+> If anyone delays or makes a mistake, the whole app gets delayed or has bugs. Customers get a bad experience."
+
+
+  application deploy >>> developer >>> deploy >> code quantity is very high >> deployed >> bugs >> fix >> he will check the code from starting to end.
+
+  in single application there is thousands of codes for 1 app >> where is bugs >>> application deployment without it takes almost 8 to 9 months.
+
+
+  developer >>> git push > github >> jenkins ke through >> code build >> test > notify to developer >>> developer >>> daily work >>> he can fix bugs for 
+  few codinbg...
+
+---
+
+### 🧱 Old SDLC Model:
+
+* Developer writes code →
+* Tester checks it →
+* Operations team deploys it
+*Each step is manual and slow**
+
+# Problems:
+
+* Miscommunication
+* Slow software delivery
+* More bugs
+* Blame game: "Developer made a mistake" vs "Server is not working"
+
+---
+
+## 🔷 3. **What DevOps Does
+
+> "DevOps is a culture where development and operations teams **work together** to deliver software **faster, with fewer errors**, using **automation**."
+
+---
+
+ DevOps in simple way
+
+> "DevOps = **Development + Operations**
+> It helps in delivering software **faster, better, and continuously**, by using **automation and teamwork**."
+
+---
+
+### 🍔 Example: Zomato App
+
+> "If a developer creates a new 'Add to Cart' feature in Zomato,
+> he pushes the code to GitHub →
+> Jenkins automatically tests it →
+> If tests pass, it is deployed to production using automation tools →
+> Customer can use the new feature quickly without waiting."
+
+---
+
+#DevOps Cycle 
+
+```
+Plan → Develop → Build → Test (selenium) → Release → Deploy → Operate → Monitor(
+                  ↑------------------------------------↓
+                           Continuous Feedback
+```
+ That’s why we call it **CI/CD**.
+
+continuous intigration and continuous deleviery >> jenkins >>> 
+
+---
+
+Introduction to DevOps Tools**
+
+> * **Git** – To store and manage code
+> * **Jenkins** – To automate testing & deployment
+> * **Docker** – To package and run apps in containers
+> * **Kubernetes** – To manage many containers
+
+---
+
+(Recap)
+
+* DevOps = Development + Operations
+* Goal = Fast, Reliable, Automated Software Delivery
+* Solves old manual, slow processes
+* Uses automation + tools
+* Very high demand in IT industry
+
